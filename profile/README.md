@@ -1,8 +1,8 @@
 # Clade Compute (`Clade Systems LLC`)
 
-**10× Faster 30× WGS — 100.000% SHA-256 Bit-Identical to Broad Institute GATK `4.5.0.0`.**
+**CladeCall — 10× Faster 30× WGS. 100% Identical Output to Broad Institute GATK `4.5.0.0`.**
 
-We build drop-in native Rust, SIMD (AWS Graviton4 NEON & x86_64 AVX-512), and single-JVM multi-shard acceleration for clinical and biopharma germline genomics pipelines—delivering DRAGEN-class speed on commodity CPUs with **0 variant diffs** and zero vendor lock-in.
+We build drop-in native Rust, SIMD (AWS Graviton4 NEON & x86_64 AVX-512), and single-JVM multi-shard acceleration for clinical and biopharma germline genomics pipelines—delivering DRAGEN-class speed on commodity CPUs with **100% identical variant output** and zero vendor lock-in.
 
 - **Auditable Public Verification Repo (MIT):** [cladecompute/gatk-accel-verify](https://github.com/cladecompute/gatk-accel-verify) (`self_verify_suite.sh`, 1-click AWS Graviton4 CloudFormation, Nextflow `nf-core/sarek`, WDL, Slurm/Apptainer)
 - **Website & Live Benchmarks:** [cladecompute.com](https://cladecompute.com)
